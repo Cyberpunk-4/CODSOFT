@@ -34,6 +34,9 @@ The dataset contains anonymized transaction details including amount, time, and 
 - F1-Score
 - ROC-AUC Score
 
+Dataset not included due to size. Can be downloaded from Kaggle.
+## Dataset
+Download from: https://www.kaggle.com/competitions/titanic/data
 ## 🚀 Key Learnings
 - Handling imbalanced data
 - Importance of recall in fraud detection
